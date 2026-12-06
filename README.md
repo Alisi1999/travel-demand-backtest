@@ -53,3 +53,7 @@ Initial implementation and analysis prepared with Codex assistance.
 ## Smoothing specification
 
 The Holt-Winters implementation fits additive level, trend and 12 monthly effects on log passenger counts. SciPy fits three smoothing coefficients at each forecast origin by minimizing one-step squared log errors after the first two years. Forecasts are exponentiated directly. The last-month model repeats the latest observed count at either horizon.
+
+## Forecast bias and empirical intervals
+
+Run `python interval_backtest.py` to reproduce [bias and interval coverage](interval_results.csv). Positive bias in that file means actual demand exceeded the forecast. At each origin, the 10th and 90th percentiles of previously observed errors define a nominal 80% interval around the point forecast. Each model and horizon gets its own history. Coverage and width start after 12 realized errors, while bias uses all origins. Coverage is measured on the subsequent forecasts and can differ from 80%.

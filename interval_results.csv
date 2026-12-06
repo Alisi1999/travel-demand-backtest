@@ -1,0 +1,11 @@
+model,horizon_months,origins,mean_actual_minus_forecast_thousands,interval_origins,coverage,mean_width_thousands
+growth_adjusted,1,82,-0.263,70,0.7857,44.17
+growth_adjusted,3,82,-0.255,68,0.7206,48.338
+holt_winters,1,82,0.924,70,0.7571,32.677
+holt_winters,3,82,2.095,68,0.7941,49.872
+last_month,1,82,3.171,70,0.6286,84.377
+last_month,3,82,8.415,68,0.6324,171.715
+log_trend,1,82,-15.834,70,0.6429,40.132
+log_trend,3,82,-16.912,68,0.5735,41.0
+seasonal,1,82,36.085,70,0.6571,47.063
+seasonal,3,82,36.756,68,0.6471,42.349
